@@ -922,7 +922,7 @@
 
                 <!-- LEFT COLUMN (4 Cols): Tall Combined FinTech Card + Partner Typography -->
                 <div
-                    class="lg:col-span-4 glass-card bg-[#0d0d17]/90 rounded-2xl p-6 flex flex-col justify-between relative overflow-hidden">
+                    class="lg:col-span-4 bg-[#0d0d17]/90 rounded-2xl p-6 flex flex-col justify-between relative overflow-hidden border border-white/10">
                     <div
                         class="absolute -top-12 -left-12 w-36 h-36 bg-purple-600/20 rounded-full blur-2xl pointer-events-none">
                     </div>
@@ -939,15 +939,15 @@
 
                         <div class="flex items-center justify-between pb-6 mb-6 border-b border-white/[0.07]">
                             <span class="text-[14px] font-semibold text-purple-400">10x Faster</span>
-                            <a href="#contact-form"
+                            <a href="solution.html"
                                 class="px-3.5 py-1 rounded-full text-[11px] font-medium text-gray-200 bg-white/[0.05] hover:bg-white/[0.1] border border-white/15 transition">
-                                CTA &nbsp;›
+                                Explore &nbsp;›
                             </a>
                         </div>
                     </div>
 
                     <!-- Bottom Part: Partner Headline -->
-                    <div class="pt-1">
+                    <div class="pt-1 z-10">
                         <h4
                             class="font-display text-[23px] sm:text-[25px] font-bold leading-[1.22] tracking-tight text-white">
                             Partner with the<br />
@@ -961,12 +961,15 @@
                     </div>
                 </div>
 
-                <!-- MIDDLE COLUMN (4 Cols): Popular Enterprise Card + Contact Form Card -->
-                <div class="lg:col-span-4 flex flex-col gap-5 justify-between">
-
-                    <!-- Top Card: Enterprise Operations Suite (Glowing Neon Border) -->
+                <!-- MIDDLE COLUMN (4 Cols): Popular Enterprise Card -->
+                <div
+                    class="lg:col-span-4 flex flex-col justify-between border border-violet-500/40 bg-[#111022]/95 rounded-2xl p-5 relative overflow-hidden shadow-[0_0_35px_rgba(139,92,246,0.1)]">
                     <div
-                        class="neon-popular-card bg-[#111022]/95 rounded-2xl p-5 flex flex-col justify-between relative overflow-hidden">
+                        class="absolute -top-12 -right-12 w-36 h-36 bg-purple-600/10 rounded-full blur-2xl pointer-events-none">
+                    </div>
+
+                    <div class="z-10">
+                        <!-- Top Part -->
                         <div class="flex items-start justify-between gap-2 mb-5">
                             <h3 class="font-display text-[16px] font-semibold text-white leading-snug">
                                 Enterprise<br />Operations Suite
@@ -977,45 +980,55 @@
                             </span>
                         </div>
 
-                        <div class="flex items-center justify-between">
+                        <div class="flex items-center justify-between mb-4">
                             <span class="text-[13.5px] font-semibold text-purple-300">65% Cost Saved</span>
                             <a href="#contact-form"
-                                class="px-3.5 py-1 rounded-full text-[11px] font-medium text-gray-200 bg-white/[0.06] hover:bg-purple-600/30 border border-white/15 transition">
-                                CTA &nbsp;›
+                                class="px-3.5 py-1.5 rounded-full text-[11px] font-medium text-gray-200 bg-white/[0.06] hover:bg-purple-600/30 border border-white/15 transition">
+                                See case study &nbsp;›
                             </a>
+                        </div>
+
+                        <!-- Workspace Snapshot -->
+                        <div class="relative overflow-hidden rounded-xl border border-white/10 aspect-[16/10] mb-4">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80"
+                                alt="Enterprise Operations Work"
+                                class="h-full w-full object-cover transition duration-500 hover:scale-105" />
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-[#111022] via-transparent to-transparent">
+                            </div>
+                            <span
+                                class="absolute bottom-2.5 left-2.5 rounded-full border border-white/15 bg-black/60 px-2.5 py-1 text-[10px] text-white/85 backdrop-blur-md">
+                                ERP + Slack + Invoices
+                            </span>
                         </div>
                     </div>
 
-                    <!-- Bottom Card: Contact Form -->
-                    <form id="contact-form"
-                        onsubmit="event.preventDefault(); this.querySelector('button').innerHTML='Sent Successfully ✓';"
-                        class="glass-card bg-[#0d0d17]/90 rounded-2xl p-5 flex flex-col gap-3.5">
-                        <div>
-                            <label class="block text-[10.5px] font-medium text-gray-300 mb-1.5">Email</label>
-                            <input type="text" placeholder="Your e-name" required
-                                class="w-full px-3.5 py-2 rounded-full bg-[#151522] border border-white/10 text-[11.5px] text-white placeholder-gray-500 focus:outline-none focus:border-purple-500 transition" />
+                    <!-- Grounded Testimonial (Bottom Part) -->
+                    <div class="rounded-xl border border-white/[0.06] bg-white/[0.02] p-3.5 z-10">
+                        <p class="text-[12px] leading-relaxed text-white/70 italic mb-3">
+                            “Our ops team stopped spending hours every morning manually reconciling vendor bills...”
+                        </p>
+                        <div class="flex items-center gap-2">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80"
+                                alt="Siddharth Nair"
+                                class="w-6 h-6 md:h-12 md:w-12 rounded-full object-cover object-center border border-white/20" />
+                            <div class="text-[10.5px]">
+                                <div class="font-medium text-white leading-none">Siddharth Nair</div>
+                                <div class="text-white/45 text-[9.5px] mt-0.5">VP Operations, Gurugram</div>
+                            </div>
                         </div>
-                        <div>
-                            <label class="block text-[10.5px] font-medium text-gray-300 mb-1.5">Contact</label>
-                            <input type="text" placeholder="Your contact" required
-                                class="w-full px-3.5 py-2 rounded-full bg-[#151522] border border-white/10 text-[11.5px] text-white placeholder-gray-500 focus:outline-none focus:border-purple-500 transition" />
-                        </div>
-                        <button type="submit"
-                            class="btn-primary-glow mt-1 w-full py-2 rounded-full text-[12px] font-semibold text-white flex items-center justify-center gap-1 transition">
-                            Send <span>›</span>
-                        </button>
-                    </form>
-
+                    </div>
                 </div>
 
-                <!-- RIGHT COLUMN (4 Cols): Healthcare Card + Footer Links & Copyright -->
-                <div class="lg:col-span-4 flex flex-col justify-between gap-5">
+                <!-- RIGHT COLUMN (4 Cols): Healthcare Card -->
+                <div
+                    class="lg:col-span-4 flex flex-col justify-between border border-white/10 bg-[#0d0d17]/90 rounded-2xl p-5 relative overflow-hidden">
 
-                    <!-- Top Card: Healthcare & Retail AI -->
-                    <div class="glass-card bg-[#0d0d17]/90 rounded-2xl p-5 flex flex-col justify-between">
-                        <div class="flex items-start justify-between gap-2 mb-7">
+                    <div>
+                        <!-- Top Part -->
+                        <div class="flex items-start justify-between gap-2 mb-4">
                             <h3 class="font-display text-[16px] font-semibold text-white">
-                                Healthcare & Retail AI
+                                Healthcare &amp; Retail AI
                             </h3>
                             <div
                                 class="w-7 h-7 rounded-lg bg-purple-950/60 border border-purple-500/30 flex items-center justify-center text-xs text-purple-300">
@@ -1023,55 +1036,43 @@
                             </div>
                         </div>
 
-                        <div class="flex items-center justify-between">
+                        <div class="flex items-center justify-between mb-4">
                             <span class="text-[13.5px] font-semibold text-purple-400">99.9% Uptime</span>
                             <a href="#contact-form"
-                                class="px-3.5 py-1 rounded-full text-[11px] font-medium text-gray-200 bg-white/[0.05] hover:bg-white/[0.1] border border-white/15 transition">
-                                CTA &nbsp;›
+                                class="px-3.5 py-1.5 rounded-full text-[11px] font-medium text-gray-200 bg-white/[0.05] hover:bg-white/[0.1] border border-white/15 transition">
+                                Talk to us &nbsp;›
                             </a>
                         </div>
-                    </div>
 
-                    <!-- Bottom Area: Footer Navigation Columns + Copyright -->
-                    <div class="px-2 pt-2 flex-1 flex flex-col justify-between">
-                        <div class="grid grid-cols-2 gap-4">
-                            <!-- Col 1: COMPANY -->
-                            <div>
-                                <h5 class="text-[10px] font-semibold uppercase tracking-wider text-gray-400 mb-3">
-                                    COMPANY
-                                </h5>
-                                <ul class="space-y-2 text-[11.5px] text-gray-400">
-                                    <li><a href="#home" class="hover:text-white transition">Home</a></li>
-                                    <li><a href="#about" class="hover:text-white transition">About</a></li>
-                                    <li><a href="#services" class="hover:text-white transition">Services</a></li>
-                                    <li><a href="#solutions" class="hover:text-white transition">Solutions</a></li>
-                                    <li><a href="#blog" class="hover:text-white transition">Blog</a></li>
-                                </ul>
+                        <!-- Healthcare desk scene -->
+                        <div class="relative overflow-hidden rounded-xl border border-white/10 aspect-[16/10] mb-4">
+                            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=900&q=80"
+                                alt="Healthcare Desk Operation"
+                                class="h-full w-full object-cover transition duration-500 hover:scale-105" />
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-[#0d0d17] via-transparent to-transparent">
                             </div>
-
-                            <!-- Col 2: LANGUAGE / LINKS -->
-                            <div>
-                                <h5 class="text-[10px] font-semibold uppercase tracking-wider text-gray-400 mb-3">
-                                    LANGUAGE
-                                </h5>
-                                <ul class="space-y-2 text-[11.5px] text-gray-400">
-                                    <li><a href="#marketing" class="hover:text-white transition">Marketing</a></li>
-                                    <li><a href="#customers" class="hover:text-white transition">Customers</a></li>
-                                    <li><a href="#binding" class="hover:text-white transition">Custom binding</a></li>
-                                    <li><a href="#privacy" class="hover:text-white transition">Privacy</a></li>
-                                    <li><a href="#contact" class="hover:text-white transition">Contact Us</a></li>
-                                </ul>
-                            </div>
-                        </div>
-
-                        <!-- Copyright Row -->
-                        <div
-                            class="flex items-center justify-between text-[10px] text-gray-500 pt-6 mt-4 border-t border-white/[0.06]">
-                            <span>© 2022 Right Reserved, Inc.</span>
-                            <span>All Rights Reserved</span>
+                            <span
+                                class="absolute bottom-2.5 left-2.5 rounded-full border border-white/15 bg-black/60 px-2.5 py-1 text-[10px] text-white/85 backdrop-blur-md">
+                                Voice &amp; WhatsApp Support
+                            </span>
                         </div>
                     </div>
 
+                    <!-- Specific details -->
+                    <div class="space-y-3 z-10">
+                        <p class="text-[12.5px] leading-relaxed text-white/60">
+                            Optimized for front desks — coordinates client appointments, status tracking, and hands off
+                            complex escalations instantly.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 text-[10px] text-white/50 pt-0.5">
+                            <span class="rounded-md border border-white/5 bg-white/[0.02] px-2 py-0.5">Hindi +
+                                English</span>
+                            <span class="rounded-md border border-white/5 bg-white/[0.02] px-2 py-0.5">CRM Sync</span>
+                            <span class="rounded-md border border-white/5 bg-white/[0.02] px-2 py-0.5">24/7
+                                Triage</span>
+                        </div>
+                    </div>
                 </div>
 
             </div>
