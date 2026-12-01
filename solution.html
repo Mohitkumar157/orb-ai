@@ -129,21 +129,24 @@
             </a>
             <nav class="glass hidden overflow-hidden items-center gap-1 rounded-full p-1.5 lg:flex"
                 aria-label="Primary navigation">
-                <a href="features.html" target="_parent"
-                    class="rounded-full px-4 py-2 text-[16px] font-medium text-white/55 transition hover:bg-white/[0.06] hover:text-white">Features</a>
+                <a href="index.html" target="_parent"
+                    class="rounded-full px-4 py-2 text-[16px] font-medium text-white/55 transition hover:bg-white/[0.06] hover:text-white">Home</a>
+                <a href="about.html" target="_parent"
+                    class="rounded-full px-4 py-2 text-[16px] font-medium text-white/55 transition hover:bg-white/[0.06] hover:text-white">About
+                    Us</a>
+                <!-- <a href="features.html" target="_parent" class="rounded-full px-4 py-2 text-[16px] font-medium text-white/55 transition hover:bg-white/[0.06] hover:text-white">Features</a> -->
                 <a href="solution.html" target="_parent"
                     class="rounded-full px-4 py-2 text-[16px] font-medium text-white/55 transition hover:bg-white/[0.06] hover:text-white">Solutions</a>
                 <a href="service.html" target="_parent"
                     class="rounded-full px-4 py-2 text-[16px] font-medium text-white/55 transition hover:bg-white/[0.06] hover:text-white">Services</a>
-                <a href="insights.html" target="_parent"
-                    class="rounded-full px-4 py-2 text-[16px] font-medium text-white/55 transition hover:bg-white/[0.06] hover:text-white">Insights</a>
+
 
             </nav>
             <button id="hamburger" class="hamburger lg:hidden" aria-label="Toggle menu"
                 aria-expanded="false"><span></span><span></span><span></span></button>
-            <a href="#contact-form"
-                class="header-start-btn group hidden lg:inline-flex h-10 items-center gap-3 rounded-full border border-white/[0.14] bg-white/[0.06] px-4 text-[11px] font-semibold text-white no-underline backdrop-blur-xl transition hover:border-violet/60 hover:bg-violet/10">
-                Start a project
+            <a href="contact.html"
+                class="container-start-btn group hidden lg:inline-flex h-10 items-center gap-3 rounded-full border border-white/[0.14] bg-white/[0.06] px-4 text-[11px] font-semibold text-white no-underline backdrop-blur-xl transition hover:border-violet/60 hover:bg-violet/10">
+                Contact Us
                 <span class="h-1.5 w-1.5 rounded-full bg-violet shadow-[0_0_12px_#8b5cf6]"></span>
             </a>
         </header>
@@ -156,13 +159,13 @@
                 <a href="features.html" target="_parent">Features</a>
                 <a href="solution.html" target="_parent">Solutions</a>
                 <a href="service.html" target="_parent">Services</a>
-                <a href="insights.html" target="_parent">Insights</a>
+                <a href="about.html" target="_parent">Insights</a>
                 <a href="contact.html">Start a project</a>
             </nav>
         </div>
 
         <!-- ==================== HERO SECTION ==================== -->
-        <section id="home" class="relative pt-10 pb-0 overflow-hidden">
+        <section id="home" class="relative pt-16 pb-0 overflow-hidden">
             <!-- Background Radial Glow -->
             <div class="hero-glow absolute inset-0 pointer-events-none"></div>
             <div class="dashboard-back-glow absolute inset-x-0 bottom-0 h-[380px] pointer-events-none"></div>
@@ -1074,7 +1077,7 @@
 
             </div>
         </section>
-        <footer class="footerr relative isolate overflow-hidden bg-ink py-16 text-white sm:py-20">
+        <footer class="footerr relative isolate overflow-hidden bg-ink pb-16 text-white">
 
             <!-- Ambient gradient glow — using project gradient (violet #7c5cff + blue #4f8dff) -->
             <div aria-hidden="true" class="pointer-events-none absolute inset-0 z-0">
@@ -1093,181 +1096,10 @@
             <!-- =========================================================
          GET IN TOUCH — heading + form
     ========================================================= -->
-            <section class="relative z-10 ">
-                <div class="container">
-                    <div class="grid grid-cols-1 gap-12 md:grid-cols-2 md:gap-8">
-
-                        <!-- Left: heading + contact -->
-                        <div class="flex flex-col justify-between">
-                            <div class="relative">
-
-                                <!-- Premium accent glow behind the heading -->
-                                <div aria-hidden="true" class="pointer-events-none absolute -left-10 -top-16 h-[340px] w-[420px] z-0
-                  bg-[radial-gradient(circle_at_30%_30%,rgba(124,92,255,0.28),transparent_60%),radial-gradient(circle_at_70%_60%,rgba(79,140,255,0.20),transparent_65%)]
-                  blur-[50px]">
-                                </div>
-
-                                <div class="w-[230px] h-auto ringgg absolute rotate-loop ">
-                                    <img src="images/circel.avif" alt="steel circel image "
-                                        class="w-full h-auto object-cover object-center" loading="lazy">
-                                </div>
-                                <!-- Icon-tag, same component used for "WHO WE ARE" / "FEATURED PROJECTS" / "TESTIMONIAL" -->
-
-                    
-                                    <div
-                                        class="mb-7 relative z-50 flex items-center text-white gap-3 text-xs font-semibold uppercase tracking-[0.2em]">
-                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white"
-                                            class="rotate-360 w-5 h-5">
-                                            <path
-                                                d="M13.1202 17.0228L8.92129 14.7324C8.19135 15.5125 7.15261 16 6 16C3.79086 16 2 14.2091 2 12C2 9.79086 3.79086 8 6 8C7.15255 8 8.19125 8.48746 8.92118 9.26746L13.1202 6.97713C13.0417 6.66441 13 6.33707 13 6C13 3.79086 14.7909 2 17 2C19.2091 2 21 3.79086 21 6C21 8.20914 19.2091 10 17 10C15.8474 10 14.8087 9.51251 14.0787 8.73246L9.87977 11.0228C9.9583 11.3355 10 11.6629 10 12C10 12.3371 9.95831 12.6644 9.87981 12.9771L14.0788 15.2675C14.8087 14.4875 15.8474 14 17 14C19.2091 14 21 15.7909 21 18C21 20.2091 19.2091 22 17 22C14.7909 22 13 20.2091 13 18C13 17.6629 13.0417 17.3355 13.1202 17.0228ZM6 14C7.10457 14 8 13.1046 8 12C8 10.8954 7.10457 10 6 10C4.89543 10 4 10.8954 4 12C4 13.1046 4.89543 14 6 14ZM17 8C18.1046 8 19 7.10457 19 6C19 4.89543 18.1046 4 17 4C15.8954 4 15 4.89543 15 6C15 7.10457 15.8954 8 17 8ZM17 20C18.1046 20 19 19.1046 19 18C19 16.8954 18.1046 16 17 16C15.8954 16 15 16.8954 15 18C15 19.1046 15.8954 20 17 20Z">
-
-                                            </path>
-                                        </svg>
-                                        Get in touch
-                                    </div>
-
-                                    <!-- Heading with the same gradient-word treatment as the hero -->
-                                    <h2
-                                        class="footer-head relative z-10 md:text-[40px] lg:text-[60px] text-4xl leading-[1.08]">
-                                        <span class="inline-block">Partner with the </span>
-                                        <span class="inline-block">Most Trusted</span>
-                                        <span class="text-violet inline-block">AI Agency in India.</span>
-                                        <span class="inline-block"> Let's Build Your</span>
-                                        <span class="text-blue inline-block">AI Future</span>
-                                        <span class="inline-block">Together</span>
-                                    </h2>
-
-                                    <p class="relative z-10 mt-6 max-w-md text-sm leading-6 text-white/60 sm:text-base">
-                                        Whether you're just exploring AI or ready to scale enterprise-wide, The AI
-                                        Division
-                                        is the AI agency built for exactly where you are. Let's start your
-                                        transformation
-                                        today.
-                                    </p>
-                            </div>
-
-                            <!-- Contact info — styled like the "12+ / 250+ / 40%" stat row -->
-                            <div
-                                class="mt-10 grid grid-cols-1 max-w-sm md:grid-cols-2 gap-6 border-t border-white/10 pt-6">
-                                <div>
-                                    <span
-                                        class="mb-1 block text-[10px] uppercase tracking-[0.15em] text-white/40">Contact</span>
-                                    <strong class="text-lg font-semibold">+91 7574959400</strong>
-                                </div>
-                                <div>
-                                    <span
-                                        class="mb-1 block text-[10px] uppercase tracking-[0.15em] text-white/40">Email</span>
-                                    <strong class="text-lg font-semibold">info@theaidivision.com</strong>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Right: form panel -->
-                        <div class="formWraper overflow-hidden">
-                            <form action="#" method="POST"
-                                class="contact-form rounded-3xl border border-[var(--border-primary)] bg-white/5 p-5 shadow-2xl backdrop-blur-xl sm:p-8">
-                                <div class="space-y-5">
-
-                                    <!-- Full Name -->
-                                    <div>
-                                        <label for="full-name" class="mb-2 block text-sm font-medium text-white">
-                                            Full Name<span class="text-cyan">*</span>
-                                        </label>
-                                        <input type="text" id="full-name" name="full_name" required autocomplete="name"
-                                            placeholder="Enter your full name" class="h-12 w-full rounded-[8px] border border-[var(--border-primary)] bg-white/5 px-4 text-sm text-white
-                           outline-none transition-all duration-300 placeholder:text-white/30
-                           focus:border-violet focus:bg-white/10 focus:ring-4 focus:ring-violet/20" />
-                                    </div>
-
-                                    <!-- Business Email -->
-                                    <div>
-                                        <label for="business-email" class="mb-2 block text-sm font-medium text-white">
-                                            Business Email<span class="text-cyan">*</span>
-                                        </label>
-                                        <input type="email" id="business-email" name="business_email" required
-                                            autocomplete="email" placeholder="name@company.com" class="h-12 w-full rounded-[8px] border border-[var(--border-primary)] bg-white/5 px-4 text-sm text-white
-                           outline-none transition-all duration-300 placeholder:text-white/30
-                           focus:border-violet focus:bg-white/10 focus:ring-4 focus:ring-violet/20" />
-                                    </div>
-
-                                    <!-- Company Name -->
-                                    <div>
-                                        <label for="company-name" class="mb-2 block text-sm font-medium text-white">
-                                            Company Name<span class="text-cyan">*</span>
-                                        </label>
-                                        <input type="text" id="company-name" name="company_name" required
-                                            autocomplete="organization" placeholder="Enter company name" class="h-12 w-full rounded-[8px] border border-[var(--border-primary)] bg-white/5 px-4 text-sm text-white
-                           outline-none transition-all duration-300 placeholder:text-white/30
-                           focus:border-violet focus:bg-white/10 focus:ring-4 focus:ring-violet/20" />
-                                    </div>
-
-                                    <!-- Phone Number -->
-                                    <div>
-                                        <label for="phone-number" class="mb-2 block text-sm font-medium text-white">
-                                            Phone Number<span class="text-cyan">*</span>
-                                        </label>
-                                        <div class="grid grid-cols-1 gap-3 sm:grid-cols-[150px_1fr]">
-                                            <select id="country-code" name="country_code" required class="h-12 w-full cursor-pointer rounded-[8px] border border-[var(--border-primary)] bg-white/5 px-4
-                             text-sm text-white outline-none transition-all duration-300
-                             focus:border-violet focus:ring-4 focus:ring-violet/20">
-                                                <option class="text-ink" value="+91">India +91</option>
-                                                <option class="text-ink" value="+1">US +1</option>
-                                                <option class="text-ink" value="+44">UK +44</option>
-                                                <option class="text-ink" value="+971">UAE +971</option>
-                                                <option class="text-ink" value="+61">Australia +61</option>
-                                            </select>
-                                            <input type="tel" id="phone-number" name="phone_number" required
-                                                inputmode="tel" autocomplete="tel" placeholder="Enter phone number"
-                                                pattern="[0-9\s()+-]{7,18}" class="h-12 w-full rounded-[8px] border border-[var(--border-primary)] bg-white/5 px-4 text-sm text-white
-                             outline-none transition-all duration-300 placeholder:text-white/30
-                             focus:border-violet focus:bg-white/10 focus:ring-4 focus:ring-violet/20" />
-                                        </div>
-                                    </div>
-
-                                    <!-- Message -->
-                                    <div>
-                                        <label for="message" class="mb-2 block text-sm font-medium text-white">
-                                            Your Message<span class="text-cyan">*</span>
-                                        </label>
-                                        <textarea id="message" name="message" rows="4" required
-                                            placeholder="Write your message..." class="w-full resize-y rounded-[8px] border border-[var(--border-primary)] bg-white/5 px-4 py-3 text-sm text-white
-                           outline-none transition-all duration-300 placeholder:text-white/30
-                           focus:border-violet focus:bg-white/10 focus:ring-4 focus:ring-violet/20"></textarea>
-                                    </div>
-
-                                    <!-- Consent -->
-                                    <div class="flex items-start gap-3">
-                                        <input type="checkbox" id="consent" name="consent" required
-                                            class="mt-1 h-4 w-4 cursor-pointer rounded border-white/20 bg-white/5 accent-violet" />
-                                        <label for="consent" class="cursor-pointer text-xs leading-5 text-white/50">
-                                            I consent to the processing of my personal data for marketing purposes,
-                                            including
-                                            receiving newsletters, marketing calls and SMS messages.
-                                        </label>
-                                    </div>
-
-                                    <!-- Submit — 8px radius, border matches input style -->
-                                    <button type="submit" class="group flex h-14 w-full items-center justify-center gap-3 rounded-[8px]
-                         border border-[var(--border-primary)] bg-gradient-to-r from-violet to-blue text-white
-                         font-semibold transition-all duration-300 hover:opacity-90">
-                                        <span>Submit</span>
-                                        <svg xmlns="http://www.w3.org/2000/svg"
-                                            class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
-                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                            <path stroke-linecap="round" stroke-linejoin="round"
-                                                d="M7 17L17 7M17 7H8M17 7V16" />
-                                        </svg>
-                                    </button>
-
-                                </div>
-                            </form>
-                        </div>
-                    </div>
-                </div>
-            </section>
+            
 
             <!-- Divider -->
-            <div class="container relative z-10 mx-auto my-16 h-px w-[calc(100%-2rem)] rounded-full bg-white/10"></div>
+            <div class="container relative z-10 mx-auto mb-16 h-px w-[calc(100%-2rem)] rounded-full bg-white/10"></div>
 
             <!-- =========================================================
          LOWER FOOTER — brand, social, link columns

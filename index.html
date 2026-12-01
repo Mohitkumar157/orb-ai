@@ -51,21 +51,24 @@
       </a>
       <nav class="glass hidden overflow-hidden items-center gap-1 rounded-full p-1.5 lg:flex"
         aria-label="Primary navigation">
-        <a href="features.html" target="_parent"
-          class="rounded-full px-4 py-2 text-[16px] font-medium text-white/55 transition hover:bg-white/[0.06] hover:text-white">Features</a>
+        <a href="index.html" target="_parent"
+          class="rounded-full px-4 py-2 text-[16px] font-medium text-white/55 transition hover:bg-white/[0.06] hover:text-white">Home</a>
+        <a href="about.html" target="_parent"
+          class="rounded-full px-4 py-2 text-[16px] font-medium text-white/55 transition hover:bg-white/[0.06] hover:text-white">About
+          Us</a>
+        <!-- <a href="features.html" target="_parent" class="rounded-full px-4 py-2 text-[16px] font-medium text-white/55 transition hover:bg-white/[0.06] hover:text-white">Features</a> -->
         <a href="solution.html" target="_parent"
           class="rounded-full px-4 py-2 text-[16px] font-medium text-white/55 transition hover:bg-white/[0.06] hover:text-white">Solutions</a>
         <a href="service.html" target="_parent"
           class="rounded-full px-4 py-2 text-[16px] font-medium text-white/55 transition hover:bg-white/[0.06] hover:text-white">Services</a>
-        <a href="insights.html" target="_parent"
-          class="rounded-full px-4 py-2 text-[16px] font-medium text-white/55 transition hover:bg-white/[0.06] hover:text-white">Insights</a>
+
 
       </nav>
       <button id="hamburger" class="hamburger lg:hidden" aria-label="Toggle menu"
         aria-expanded="false"><span></span><span></span><span></span></button>
-      <a href="#contact-form"
-        class="header-start-btn group hidden lg:inline-flex h-10 items-center gap-3 rounded-full border border-white/[0.14] bg-white/[0.06] px-4 text-[11px] font-semibold text-white no-underline backdrop-blur-xl transition hover:border-violet/60 hover:bg-violet/10">
-        Start a project
+      <a href="contact.html"
+        class="container-start-btn group hidden lg:inline-flex h-10 items-center gap-3 rounded-full border border-white/[0.14] bg-white/[0.06] px-4 text-[11px] font-semibold text-white no-underline backdrop-blur-xl transition hover:border-violet/60 hover:bg-violet/10">
+        Contact Us
         <span class="h-1.5 w-1.5 rounded-full bg-violet shadow-[0_0_12px_#8b5cf6]"></span>
       </a>
     </header>
@@ -78,7 +81,7 @@
         <a href="features.html" target="_parent">Features</a>
         <a href="solution.html" target="_parent">Solutions</a>
         <a href="service.html" target="_parent">Services</a>
-        <a href="insights.html" target="_parent">Insights</a>
+        <a href="about.html" target="_parent">Insights</a>
         <a href="contact.html">Start a project</a>
       </nav>
     </div>
@@ -184,7 +187,7 @@
       </div>
     </section>
   </div>
-  <section class="relative isolate overflow-hidden bg-[var(--bg-black)] py-16 md:py-20 lg:py-24" id="about">
+  <section class="relative isolate overflow-hidden bg-[var(--bg-black)] py-16 " id="about">
     <div class="container lg:p-0">
       <div class="absolute inset-x-0 top-0 h-px bg-black/10"></div>
       <div class="absolute -left-24 top-20 h-64 w-64 rounded-full bg-acid/20 blur-3xl"></div>
@@ -298,7 +301,7 @@
 
   <div class="grain"></div>
 
-  <section class="relative pt-16 pb-5 md:pb-6 lg:pt-24 md:pt-20">
+  <section class="relative pt-16">
     <div class="bg-glow"></div>
 
     <div class="container">
@@ -456,14 +459,14 @@
       <div class="flex animate-[marquee_40s_linear_infinite]">
 
         <div
-          class="text-4xl py-16 md:py-20 lg:py-24 md:text-[80px] lg:text-[90px] font-bold pr-12 leading-none text-white">
+          class="text-4xl py-16 md:text-[80px] lg:text-[90px] font-bold pr-12 leading-none text-white">
           <span class="inline-block">● AI Automation ● Machine Learning ● AI Agents ● Workflow Automation ● Enterprise
             AI ● Data
             Intelligence ● API Integration ● LLM Integration</span>
         </div>
 
         <div
-          class="text-4xl py-16 md:py-20 lg:py-24 md:text-[80px] lg:text-[90px] font-bold pr-12 leading-none text-white">
+          class="text-4xl py-16 md:text-[80px] lg:text-[90px] font-bold pr-12 leading-none text-white">
           <span class="inline-block">● AI Automation ● Machine Learning ● AI Agents ● Workflow Automation ● Enterprise
             AI ● Data
             Intelligence ● API Integration ● LLM Integration</span>
@@ -475,240 +478,116 @@
 
 
 
-  <section class="projects flex flex-col gap-4 md:gap-8 lg:gap-10 pb-16 md:pb-20 lg:pb-24">
+  <section class="projects flex flex-col gap-4 md:gap-8 lg:gap-10 pb-16">
 
     <div class="container">
-      <div class="heading">
-        <div class="mb-7 flex items-center text-white gap-3 text-xs font-semibold uppercase tracking-[0.2em]">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="rotate-360 w-5 h-5">
-            <path
-              d="M13.1202 17.0228L8.92129 14.7324C8.19135 15.5125 7.15261 16 6 16C3.79086 16 2 14.2091 2 12C2 9.79086 3.79086 8 6 8C7.15255 8 8.19125 8.48746 8.92118 9.26746L13.1202 6.97713C13.0417 6.66441 13 6.33707 13 6C13 3.79086 14.7909 2 17 2C19.2091 2 21 3.79086 21 6C21 8.20914 19.2091 10 17 10C15.8474 10 14.8087 9.51251 14.0787 8.73246L9.87977 11.0228C9.9583 11.3355 10 11.6629 10 12C10 12.3371 9.95831 12.6644 9.87981 12.9771L14.0788 15.2675C14.8087 14.4875 15.8474 14 17 14C19.2091 14 21 15.7909 21 18C21 20.2091 19.2091 22 17 22C14.7909 22 13 20.2091 13 18C13 17.6629 13.0417 17.3355 13.1202 17.0228ZM6 14C7.10457 14 8 13.1046 8 12C8 10.8954 7.10457 10 6 10C4.89543 10 4 10.8954 4 12C4 13.1046 4.89543 14 6 14ZM17 8C18.1046 8 19 7.10457 19 6C19 4.89543 18.1046 4 17 4C15.8954 4 15 4.89543 15 6C15 7.10457 15.8954 8 17 8ZM17 20C18.1046 20 19 19.1046 19 18C19 16.8954 18.1046 16 17 16C15.8954 16 15 16.8954 15 18C15 19.1046 15.8954 20 17 20Z">
-
-            </path>
-          </svg>
-          Featured projects
-        </div>
-      </div>
       <div>
         <h2 class="md:text-[40px] lg:text-[60px] text-4xl mb-5 leading-[1.08]">
-          Projects that drive real impact
+          Leading AI Solutions <br class="hidden md:block"> Company for AI Consulting, <br class="hidden md:block"> AI
+          Agents & Automation
         </h2>
       </div>
     </div>
 
 
+    <div aria-label="Custom AI solutions" class="">
+      <div class="container p-0">
+        <div class="mx-auto grid grid-cols-1 gap-4 lg:grid-cols-2">
 
-    <section>
-      <div class="container">
-        <div class="case-section p-6 group ">
-          <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+          <!-- LEFT PANEL -->
+          <article
+            class="border border-[#393939] relative rounded-2xl overflow-hidden bg-ink text-white px-8 py-12 sm:px-12 sm:py-16 flex flex-col justify-center overflow-hidden">
+            <!-- ambient glow -->
+            <div class="pointer-events-none absolute -top-24 -left-24 w-72 h-72 bg-violet/20 rounded-full blur-3xl">
+            </div>
 
-            <!-- Left content -->
-            <div class="relative z-10 flex flex-col">
-              <div class="mb-3">
-                <h2 class="text-3xl md:text-[40px] leading-[1.08]">
-                  AI for Lead<br class="hidden sm:block">
-                  Qualification – SaaS<br class="hidden sm:block">
-                  Company
-                </h2>
-              </div>
+            <nav aria-label="Category tags" class="relative z-10 mb-8">
+              <ul class="flex flex-wrap gap-3">
+                <li>
+                  <a href="#"
+                    class="inline-block bg-white text-ink text-sm font-medium px-4 py-2 rounded-full hover:bg-white/90 transition">
+                    AI Solutions
+                  </a>
+                </li>
+                <li>
+                  <a href="#"
+                    class="inline-block bg-transparent border border-white/25 text-white text-sm font-medium px-4 py-2 rounded-full hover:border-white/60 transition">
+                    AI Services
+                  </a>
+                </li>
+              </ul>
+            </nav>
 
-              <p class="text-white/55 text-sm sm:text-base leading-relaxed mt-8 max-w-md">
-                AI-driven lead scoring <span class="font-semibold text-white">boosted conversions by 40%</span> for a
-                SaaS company, reducing wasted time and doubling recurring revenue.
-              </p>
+            <h2
+              class="business-heading overflow-hidden relative z-10 font-display  leading-[1.08] text-4xl sm:text-5xl tracking-tight">
+              <span class="inline-block">Built for Business</span>.
+              <span class="inline-block">Powered by AI</span>.
+              <span class="inline-block">Delivered by a</span>
+              <span class="inline-block">World&#8209;Class</span>
+              <span></span>
+            </h2>
 
-              <div class="flex flex-wrap gap-3 mt-8">
-                <span class="tag-pill">Startup</span>
-                <span class="tag-pill">SAAS</span>
+            <p class="scalingwithAi relative z-10 mt-6 max-w-md text-white/60 text-base leading-relaxed">
+              Stop experimenting with AI. Start scaling with it — backed by an AI agency
+              that has the expertise, tools, and track record to deliver results that matter.
+            </p>
+
+            <a href="#"
+              class="relative z-10 mt-8 inline-flex items-center gap-2 text-sm font-semibold link-underline w-fit">
+              Explore more
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none">
+                <path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+          </article>
+
+          <!-- RIGHT PANEL -->
+          <article
+            class="relative rounded-2xl overflow-hidden bg-gradient-to-br from-violet via-[#5b6ef5] to-azure text-white px-8 py-12 sm:px-12 sm:py-16 min-h-[520px] flex flex-col justify-between">
+
+            <!-- diagonal ribbon -->
+            <div class="pointer-events-none absolute inset-0">
+              <div class="absolute top-[-10%] right-[8%] w-[46%] h-[140%] bg-white/10 rotate-[22deg] rounded-[3rem]">
               </div>
             </div>
 
-            <!-- Right visual -->
+            <!-- dot grid -->
+            <div class="dot-grid dot-pulse pointer-events-none absolute right-[6%] top-[38%] w-40 h-40">
+            </div>
+
+            <!-- abstract AI figure (custom SVG, avoids external image) -->
+            <figure class="pointer-events-none absolute right-[-4%] top-[6%] w-[58%] max-w-[360px] float-slow"
+              aria-hidden="true">
+              <img src="images/ai-img.png" alt="ai-image" loading="lazy" class="w-full h-auto object-cover object-end">
+            </figure>
+
             <div class="relative z-10">
-              <div class="laptop-wrap p-6 sm:p-8">
-                <div class="laptop-body">
-                  <div class="laptop-screen overflow-hidden">
-                    <img src="https://picsum.photos/id/1027/900/560" alt="Case study preview"
-                      class="group-hover:scale-110 transition-all duration-500">
-
-                    <div class="browser-topbar">
-                      <span class="brand-mark">BATAVIA</span>
-                      <div class="nav-mini">
-                        <span>Shop</span>
-                        <span>New Arrivals</span>
-                      </div>
-                    </div>
-
-                    <div class="screen-overlay-text">
-                      <div class="l1">FASHION THAT STANDS</div>
-                      <div class="l2">THE TEST OF TIME</div>
-                    </div>
-
-
-                  </div>
-
-                  <div class="laptop-base"></div>
-                  <div class="laptop-stand"></div>
-                </div>
-              </div>
-
-              <div class="brand-caption">BATAVIA</div>
+              <p class="stat-outline font-display font-bold text-7xl sm:text-8xl leading-none" id="stat-number"
+                data-target="100">100%</p>
+              <p class="mt-3 text-sm font-medium tracking-wide text-white/85">Tailored</p>
             </div>
 
-          </div>
+            <h3
+              class="CustomAISolutions overflow-hidden relative z-10 font-display  text-3xl sm:text-4xl leading-tight max-w-md">
+              <span class="inline-block">Custom AI Solutions for</span> <span class="inline-block">Every Business</span>
+            </h3>
+          </article>
+
         </div>
       </div>
-    </section>
-
-
-    <section>
-      <div class="container">
-        <div class="case-section p-6 group ">
-          <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
-
-            <!-- Left content -->
-            <div class="relative z-10 flex flex-col">
-              <div class="mb-3">
-                <h2 class="text-3xl md:text-[40px] leading-[1.08]">
-                  AI for Lead<br class="hidden sm:block">
-                  Qualification – SaaS<br class="hidden sm:block">
-                  Company
-                </h2>
-              </div>
-
-              <p class="text-white/55 text-sm sm:text-base leading-relaxed mt-8 max-w-md">
-                AI-driven lead scoring <span class="font-semibold text-white">boosted conversions by 40%</span> for a
-                SaaS company, reducing wasted time and doubling recurring revenue.
-              </p>
-
-              <div class="flex flex-wrap gap-3 mt-8">
-                <span class="tag-pill">Startup</span>
-                <span class="tag-pill">SAAS</span>
-              </div>
-            </div>
-
-            <!-- Right visual -->
-            <div class="relative z-10">
-              <div class="laptop-wrap p-6 sm:p-8">
-                <div class="laptop-body">
-                  <div class="laptop-screen overflow-hidden">
-                    <img
-                      src="https://framerusercontent.com/images/bIoafZBGDDkv76VvPOYCtZk.jpg?scale-down-to=1024&width=1100&height=900"
-                      alt="Case study preview"
-                      class="group-hover:scale-110 transition-all duration-500 object-cover object-center">
-
-                    <div class="browser-topbar">
-                      <span class="brand-mark">BATAVIA</span>
-                      <div class="nav-mini">
-                        <span>Shop</span>
-                        <span>New Arrivals</span>
-                      </div>
-                    </div>
-
-                    <div class="screen-overlay-text">
-                      <div class="l1">FASHION THAT STANDS</div>
-                      <div class="l2">THE TEST OF TIME</div>
-                    </div>
-
-
-                  </div>
-
-                  <div class="laptop-base"></div>
-                  <div class="laptop-stand"></div>
-                </div>
-              </div>
-
-              <div class="brand-caption">BATAVIA</div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="">
-      <div class="container">
-        <div class="case-section p-6 group ">
-          <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
-
-            <!-- Left content -->
-            <div class="relative z-10 flex flex-col">
-              <div class="mb-3">
-                <h2 class="text-3xl md:text-[40px] leading-[1.08]">
-                  AI for Lead<br class="hidden sm:block">
-                  Qualification – SaaS<br class="hidden sm:block">
-                  Company
-                </h2>
-              </div>
-
-              <p class="text-white/55 text-sm sm:text-base leading-relaxed mt-8 max-w-md">
-                AI-driven lead scoring <span class="font-semibold text-white">boosted conversions by 40%</span> for a
-                SaaS company, reducing wasted time and doubling recurring revenue.
-              </p>
-
-              <div class="flex flex-wrap gap-3 mt-8">
-                <span class="tag-pill">Startup</span>
-                <span class="tag-pill">SAAS</span>
-              </div>
-            </div>
-
-            <!-- Right visual -->
-            <div class="relative z-10">
-              <div class="laptop-wrap p-6 sm:p-8">
-                <div class="laptop-body">
-                  <div class="laptop-screen overflow-hidden">
-                    <img src="https://picsum.photos/id/1027/900/560" alt="Case study preview"
-                      class="group-hover:scale-110 transition-all duration-500">
-
-                    <div class="browser-topbar">
-                      <span class="brand-mark">BATAVIA</span>
-                      <div class="nav-mini">
-                        <span>Shop</span>
-                        <span>New Arrivals</span>
-                      </div>
-                    </div>
-
-                    <div class="screen-overlay-text">
-                      <div class="l1">FASHION THAT STANDS</div>
-                      <div class="l2">THE TEST OF TIME</div>
-                    </div>
-
-
-                  </div>
-
-                  <div class="laptop-base"></div>
-                  <div class="laptop-stand"></div>
-                </div>
-              </div>
-
-              <div class="brand-caption">BATAVIA</div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-
-
-    <div class="container text-center flex justify-center items-center mt-5">
-      <button class="more-works-btn lg:w-[450px] md:w-[250px] w-full">
-        More Works
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-          stroke-linecap="round" stroke-linejoin="round">
-          <path d="M7 17L17 7" />
-          <path d="M7 7h10v10" />
-        </svg>
-      </button>
     </div>
+
+
+
+
+
+
   </section>
 
 
 
-  <section class="video-section  py-16 md:py-20 lg:py-24" id="demo-video-section">
+  <section class="video-section  py-16 " id="demo-video-section">
     <div class="container lg:p-0 cursor-pointer">
 
       <!-- Scales from 0.6 -> 1 as the user scrolls it into view -->
@@ -757,7 +636,7 @@
 
 
 
-  <section class="services-section py-16 lg:py-24 md:py-20">
+  <section class="services-section py-16">
     <div class="container">
 
       <div class="md:text-start mb-12 sm:mb-14">
@@ -897,172 +776,184 @@
 
 
 
-  <section class="testi-section py-16 md:py-20 lg:py-24">
+  <section class="testi-section py-16">
     <div class="container">
 
-      <div class="text-start ">
 
-        <div class="mb-7 flex items-center text-white gap-3 text-xs font-semibold uppercase tracking-[0.2em]">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="rotate-360 w-5 h-5">
-            <path
-              d="M13.1202 17.0228L8.92129 14.7324C8.19135 15.5125 7.15261 16 6 16C3.79086 16 2 14.2091 2 12C2 9.79086 3.79086 8 6 8C7.15255 8 8.19125 8.48746 8.92118 9.26746L13.1202 6.97713C13.0417 6.66441 13 6.33707 13 6C13 3.79086 14.7909 2 17 2C19.2091 2 21 3.79086 21 6C21 8.20914 19.2091 10 17 10C15.8474 10 14.8087 9.51251 14.0787 8.73246L9.87977 11.0228C9.9583 11.3355 10 11.6629 10 12C10 12.3371 9.95831 12.6644 9.87981 12.9771L14.0788 15.2675C14.8087 14.4875 15.8474 14 17 14C19.2091 14 21 15.7909 21 18C21 20.2091 19.2091 22 17 22C14.7909 22 13 20.2091 13 18C13 17.6629 13.0417 17.3355 13.1202 17.0228ZM6 14C7.10457 14 8 13.1046 8 12C8 10.8954 7.10457 10 6 10C4.89543 10 4 10.8954 4 12C4 13.1046 4.89543 14 6 14ZM17 8C18.1046 8 19 7.10457 19 6C19 4.89543 18.1046 4 17 4C15.8954 4 15 4.89543 15 6C15 7.10457 15.8954 8 17 8ZM17 20C18.1046 20 19 19.1046 19 18C19 16.8954 18.1046 16 17 16C15.8954 16 15 16.8954 15 18C15 19.1046 15.8954 20 17 20Z">
-
-            </path>
-          </svg>
-          Testimonial
-        </div>
-        <h2 class="md:text-[40px] lg:text-[60px] text-4xl leading-[1.08] mb-8 md:mb-8">
-          Stories shared by
-          <span class="bg-gradient-to-r from-[#a48cff] to-[#6ea8ff] bg-clip-text text-transparent">trusted
-            partners</span>
-        </h2>
-      </div>
-
-      <div class="cards-grid">
-
-        <!-- Card 1 -->
-        <div class="t-card">
-          <div class="quote-mark">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#a48cff">
-              <path
-                d="M9.5 4C6 4 3.5 6.7 3.5 10.2c0 3.1 2.1 5.3 4.9 5.3.4 0 .8-.1 1.1-.2-.6 1.9-2.2 3.4-4.4 4.1l1 1.9c3.9-1.3 6.4-4.5 6.4-9C12.5 8 10.9 4 9.5 4zm10 0c-3.5 0-6 2.7-6 6.2 0 3.1 2.1 5.3 4.9 5.3.4 0 .8-.1 1.1-.2-.6 1.9-2.2 3.4-4.4 4.1l1 1.9c3.9-1.3 6.4-4.5 6.4-9C22.5 8 20.9 4 19.5 4z" />
-            </svg>
-          </div>
-          <div class="stars">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24">
-              <path d="M12 2l2.9 6.3L21 9l-5 4.6L17.5 21 12 17.3 6.5 21 8 13.6 3 9l6.1-0.7L12 2z" />
-            </svg>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24">
-              <path d="M12 2l2.9 6.3L21 9l-5 4.6L17.5 21 12 17.3 6.5 21 8 13.6 3 9l6.1-0.7L12 2z" />
-            </svg>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24">
-              <path d="M12 2l2.9 6.3L21 9l-5 4.6L17.5 21 12 17.3 6.5 21 8 13.6 3 9l6.1-0.7L12 2z" />
-            </svg>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24">
-              <path d="M12 2l2.9 6.3L21 9l-5 4.6L17.5 21 12 17.3 6.5 21 8 13.6 3 9l6.1-0.7L12 2z" />
-            </svg>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24">
-              <path d="M12 2l2.9 6.3L21 9l-5 4.6L17.5 21 12 17.3 6.5 21 8 13.6 3 9l6.1-0.7L12 2z" />
-            </svg>
-          </div>
-          <p class="text-white/70 text-sm leading-relaxed mb-2">
-            Working with the team completely transformed how we manage automation. Tasks that once took hours are now
-            handled in minutes with consistent accuracy.
-          </p>
-          <div class="stat-chip">
-            <span class="n">120+</span>
-            <span class="l">Workflow automations</span>
-          </div>
-          <div class="flex items-center gap-3 mt-6 pt-5" style="border-top:1px solid var(--border-primary);">
-            <div class="avatar" style="background: linear-gradient(135deg,#2a2a33,#0f0f14);">EC</div>
-            <div>
-              <div class="text-sm font-semibold">Ethan Carter</div>
-              <div class="text-xs" style="color:#a48cff;">Operations Director</div>
-            </div>
-          </div>
+      <div class="flex flex-col gap-4 lg:flex-row w-full mb-12">
+        <div class="lg:w-[60%]">
+          <!-- <span class="mb-4 inline-block">[services]</span> -->
+          <h2 class="AI-Agency-Service text-white overflow-hidden text-4xl md:text-[56px]  leading-[1.08]">
+            Our AI Agency Services — Built for Business, Designed for Enterprise Scale
+          </h2>
         </div>
 
-        <!-- Card 2 -->
-        <div class="t-card">
-          <div class="quote-mark">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#a48cff">
-              <path
-                d="M9.5 4C6 4 3.5 6.7 3.5 10.2c0 3.1 2.1 5.3 4.9 5.3.4 0 .8-.1 1.1-.2-.6 1.9-2.2 3.4-4.4 4.1l1 1.9c3.9-1.3 6.4-4.5 6.4-9C12.5 8 10.9 4 9.5 4zm10 0c-3.5 0-6 2.7-6 6.2 0 3.1 2.1 5.3 4.9 5.3.4 0 .8-.1 1.1-.2-.6 1.9-2.2 3.4-4.4 4.1l1 1.9c3.9-1.3 6.4-4.5 6.4-9C22.5 8 20.9 4 19.5 4z" />
+        <div
+          class="flex flex-col items-start gap-4 md:flex-row justify-bitween md:gap-8 md:items-center lg:items-end lg:w-[40%]">
+          <p class="font-semibold text-white my-4 md:my-0"><span class="text-white">One AI
+              Agency.</span> Every AI
+            Service <br class="hidden md:block"> Your Business Needs.</p>
+          <a href="#"
+            class="inline-flex items-center gap-2 rounded-full border border-violet/40 text-white text-sm font-semibold px-6 py-3 hover:border-violet hover:bg-violet/5 transition">
+            Explore more
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none">
+              <path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round"></path>
             </svg>
-          </div>
-          <div class="stars">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24">
-              <path d="M12 2l2.9 6.3L21 9l-5 4.6L17.5 21 12 17.3 6.5 21 8 13.6 3 9l6.1-0.7L12 2z" />
-            </svg>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24">
-              <path d="M12 2l2.9 6.3L21 9l-5 4.6L17.5 21 12 17.3 6.5 21 8 13.6 3 9l6.1-0.7L12 2z" />
-            </svg>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24">
-              <path d="M12 2l2.9 6.3L21 9l-5 4.6L17.5 21 12 17.3 6.5 21 8 13.6 3 9l6.1-0.7L12 2z" />
-            </svg>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24">
-              <path d="M12 2l2.9 6.3L21 9l-5 4.6L17.5 21 12 17.3 6.5 21 8 13.6 3 9l6.1-0.7L12 2z" />
-            </svg>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24">
-              <path d="M12 2l2.9 6.3L21 9l-5 4.6L17.5 21 12 17.3 6.5 21 8 13.6 3 9l6.1-0.7L12 2z" />
-            </svg>
-          </div>
-          <p class="text-white/70 text-sm leading-relaxed mb-2">
-            Their AI systems helped us simplify complex processes while improving team productivity across multiple
-            departments without adding unnecessary operational overhead.
-          </p>
-          <div class="stat-chip">
-            <span class="n">98%</span>
-            <span class="l">Client satisfaction</span>
-          </div>
-          <div class="flex items-center gap-3 mt-6 pt-5" style="border-top:1px solid var(--border-primary);">
-            <div class="avatar" style="background: linear-gradient(135deg,#2a2a33,#0f0f14);">SM</div>
-            <div>
-              <div class="text-sm font-semibold">Sophia Miller</div>
-              <div class="text-xs" style="color:#a48cff;">Product Strategy Lead</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="t-card card-full-md">
-          <div class="quote-mark">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#a48cff">
-              <path
-                d="M9.5 4C6 4 3.5 6.7 3.5 10.2c0 3.1 2.1 5.3 4.9 5.3.4 0 .8-.1 1.1-.2-.6 1.9-2.2 3.4-4.4 4.1l1 1.9c3.9-1.3 6.4-4.5 6.4-9C12.5 8 10.9 4 9.5 4zm10 0c-3.5 0-6 2.7-6 6.2 0 3.1 2.1 5.3 4.9 5.3.4 0 .8-.1 1.1-.2-.6 1.9-2.2 3.4-4.4 4.1l1 1.9c3.9-1.3 6.4-4.5 6.4-9C22.5 8 20.9 4 19.5 4z" />
-            </svg>
-          </div>
-          <div class="stars">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24">
-              <path d="M12 2l2.9 6.3L21 9l-5 4.6L17.5 21 12 17.3 6.5 21 8 13.6 3 9l6.1-0.7L12 2z" />
-            </svg>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24">
-              <path d="M12 2l2.9 6.3L21 9l-5 4.6L17.5 21 12 17.3 6.5 21 8 13.6 3 9l6.1-0.7L12 2z" />
-            </svg>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24">
-              <path d="M12 2l2.9 6.3L21 9l-5 4.6L17.5 21 12 17.3 6.5 21 8 13.6 3 9l6.1-0.7L12 2z" />
-            </svg>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24">
-              <path d="M12 2l2.9 6.3L21 9l-5 4.6L17.5 21 12 17.3 6.5 21 8 13.6 3 9l6.1-0.7L12 2z" />
-            </svg>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="#fbbf24">
-              <path d="M12 2l2.9 6.3L21 9l-5 4.6L17.5 21 12 17.3 6.5 21 8 13.6 3 9l6.1-0.7L12 2z" />
-            </svg>
-          </div>
-          <p class="text-white/70 text-sm leading-relaxed mb-2">
-            What stood out most was their ability to build scalable AI workflows that integrated perfectly with our
-            existing systems while maintaining speed and long-term reliability.
-          </p>
-          <div class="stat-chip">
-            <span class="n">96%</span>
-            <span class="l">Workflow accuracy</span>
-          </div>
-          <div class="flex items-center gap-3 mt-6 pt-5" style="border-top:1px solid var(--border-primary);">
-            <div class="avatar" style="background: linear-gradient(135deg,#2a2a33,#0f0f14);">DB</div>
-            <div>
-              <div class="text-sm font-semibold">Daniel Brooks</div>
-              <div class="text-xs" style="color:#a48cff;">Marketing Manager</div>
-            </div>
-          </div>
+          </a>
         </div>
 
       </div>
 
-      <div class="flex items-center justify-center gap-4 mt-12">
-        <button class="nav-btn" aria-label="Previous testimonial">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-            stroke-linecap="round" stroke-linejoin="round">
-            <path d="M15 18l-6-6 6-6" />
-          </svg>
-        </button>
-        <button class="nav-btn" aria-label="Next testimonial">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-            stroke-linecap="round" stroke-linejoin="round">
-            <path d="M9 18l6-6-6-6" />
-          </svg>
-        </button>
-      </div>
+      <!-- SERVICES GRID -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 overflow-hidden">
 
+        <!-- CARD 1 — AI Consulting & Solutions -->
+        <article
+          class="cardd bg-gradient-to-br from-[#45D0BD] to-[#44B6E9] card relative overflow-hidden rounded-2xl md:rounded-3xl lg:row-span-2 bg-gradient-to-br from-mint via-azure to-violet text-white p-9 flex flex-col justify-end">
+          <img src="images/sphere.png" alt="" class="absolute w-full h-auto left-0 top-0">
+          <div class=" z-10">
+            <h3 class="font-display text-[25px] mb-3">AI Consulting &amp; Solutions</h3>
+            <p class="text-sm text-white/85 leading-relaxed max-w-xs">
+              Strategic AI consulting that helps enterprises build a clear AI roadmap, align
+              technology with business goals, and implement solutions that deliver measurable
+              outcomes.
+            </p>
+          </div>
+          <!-- <div class="
+                        absolute p-4 rounded-xl right-0 bottom-0 bg-white before:content-[''] before:absolute before:bottom-0 before:-left-[40px]
+                         before:w-10 before:h-10
+                         before:rounded-br-[22px]
+                         before:bg-tranparent
+                         before:overflow-hidden
+                         before:shadow-[0_20px_0_0_#ffffff]
+                         after:content-[''] 
+                         after:absolute 
+                         after:bottom-0 
+                         after:-right-[40px]
+                         after:bg-tranparent
+                         after:w-10 
+                         after:h-10
+                         after:overflow-hidden
+                         after:rounded-bl-[22px]
+                         after:shadow-[0_20px_0_0_#ffffff] z-10">
+                            <a href="#" aria-label="Explore AI Consulting & Solutions"
+                                class="arrow-btn  w-10 h-10 rounded-full bg-ink flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-white" viewBox="0 0 24 24"
+                                    fill="none">
+                                    <path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                        </div> -->
+        </article>
+
+        <!-- CARD 2 — AI Agents -->
+        <article
+          class="cardd relative overflow-hidden rounded-2xl md:rounded-3xl lg:row-span-2 bg-[#AC8DE0] text-white flex flex-col justify-between">
+          <div class="p-8">
+            <h3 class="font-display text-[25px] mb-3">AI Agents</h3>
+            <p class="text-white/85 leading-relaxed">
+              Custom AI agents that think, learn, and act autonomously — helping enterprises automate
+              complex decisions and operate with greater speed and intelligence.
+            </p>
+          </div>
+
+
+          <div class=" w-full h-auto">
+            <img src="images/Dots.png" alt="dot-grid" class="w-full h-auto">
+          </div>
+
+
+          <!-- <a href="#" aria-label="Explore AI Agents"
+                            class="arrow-btn absolute right-6 bottom-6 z-10 w-10 h-10 rounded-full bg-ink flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-white" viewBox="0 0 24 24"
+                                fill="none">
+                                <path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a> -->
+
+          <img src="images/3x.png" alt="3x" class="w-full h-auto absolute bottom-0 left-0 px-2">
+        </article>
+
+        <!-- CARD 3a — AI Automation -->
+        <article class="flex flex-col gap-4 lg:row-span-2">
+          <div
+            class="cardd relative overflow-hidden rounded-2xl md:rounded-3xl min-h-[160px] text-[#111111] bg-[#F4F9FA] border border-slate-100 p-7 flex items-center">
+            <img src="images/Group-18418.png" alt="circel-image" class="absolute top-0 right-0">
+            <h3 class="relative z-10 font-display  text-[25px] text-ink">AI Automation</h3>
+          </div>
+
+          <!-- CARD 3b — AI Voice Agents -->
+          <article
+            class="border border-[#393939] cardd flex-1 relative overflow-hidden rounded-2xl md:rounded-3xl bg-ink text-white p-9 flex flex-col justify-center gap-8">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 50" fill="#44C7F4">
+                <path fill="#44C7F4"
+                  d="M23.5 2.67969C16.1528 2.67969 9.65337 6.31014 5.69784 11.879C5.41301 12.28 4.85704 12.3742 4.45599 12.0894C4.05499 11.8045 3.96081 11.2486 4.24567 10.8475C8.52094 4.82854 15.5515 0.898438 23.5 0.898438C36.5348 0.898438 47.1016 11.4652 47.1016 24.5C47.1016 33.8903 41.6175 41.9981 33.6815 45.7984C33.2379 46.0108 32.706 45.8233 32.4936 45.3798C32.2812 44.9363 32.4686 44.4041 32.9122 44.1917C40.2531 40.6764 45.3203 33.179 45.3203 24.5C45.3203 12.449 35.5511 2.67969 23.5 2.67969Z" />
+
+                <path fill="#44C7F4" fill-rule="evenodd" clip-rule="evenodd"
+                  d="M6.43692 38.9348C2.40275 33.6183 0.695107 28.4055 0.177253 24.3128C-0.0834325 22.2522 -0.0436661 20.4668 0.157838 19.0877C0.258478 18.3991 0.401468 17.7978 0.575185 17.3072C0.74044 16.8405 0.963364 16.3871 1.27294 16.0775C2.73459 14.6159 5.18573 14.0557 7.20241 13.8924C8.24133 13.8084 10.0114 13.8125 11.1146 14.0727C11.3946 14.1387 11.7262 14.2395 11.9812 14.4146C12.6504 14.8742 13.1169 15.6928 13.4483 16.52C13.7935 17.3815 14.0512 18.4051 14.2208 19.4441C14.5532 21.4818 14.5799 23.7971 14.1031 25.2272C13.909 25.8093 13.4204 26.3057 12.9861 26.6748C12.5187 27.0721 11.2543 27.8401 10.0928 28.5247C10.809 30.2893 11.8027 32.245 13.0486 33.7232C14.2323 35.1335 16.1527 36.969 17.6615 37.7823C18.5624 36.6634 19.5363 35.6656 20.0129 35.2794C20.4557 34.9206 21.0336 34.5318 21.6415 34.4483C23.135 34.2433 25.4057 34.696 27.3473 35.3983C28.3373 35.7564 29.2958 36.1983 30.079 36.6963C30.831 37.1745 31.5495 37.7838 31.878 38.5263C32.0031 38.8092 32.0411 39.1537 32.0543 39.4411C32.0689 39.7586 32.0571 40.1298 32.0221 40.5312C31.9521 41.335 31.7847 42.3138 31.5106 43.3193C30.9785 45.2716 29.9763 47.5774 28.2703 48.7445C27.909 48.9921 27.4223 49.1275 26.9331 49.2041C26.419 49.2843 25.8016 49.3141 25.1062 49.286C23.7137 49.2299 21.9514 48.94 19.9742 48.3041C16.0139 47.0305 11.2543 44.5395 6.43692 38.9348Z" />
+
+                <path fill="#44C7F4" fill-rule="evenodd" clip-rule="evenodd"
+                  d="M30.8863 16.4392C31.0511 16.1894 31.3304 16.0391 31.6297 16.0391H33.007C33.4989 16.0391 33.8976 16.4378 33.8976 16.9297V23.5351H34.1876C34.6795 23.5351 35.0782 23.9338 35.0782 24.4257C35.0782 24.9176 34.6795 25.3163 34.1876 25.3163H33.8976V28.0625C33.8976 28.5544 33.4989 28.9531 33.007 28.9531C32.5151 28.9531 32.1164 28.5544 32.1164 28.0625V25.3163H27.3008C26.8089 25.3163 26.4102 24.9176 26.4102 24.4257V23.4902C26.4102 23.3158 26.4614 23.1452 26.5574 22.9997L30.8863 16.4392ZM32.1164 23.5351V17.8203H32.109L28.3382 23.5351H32.1164Z" />
+
+                <path fill="#44C7F4"
+                  d="M21.6295 17.9001C20.4745 17.706 18.9325 18.2813 18.0278 19.777C17.7732 20.1979 17.2257 20.3327 16.8048 20.0781C16.3839 19.8235 16.2491 19.276 16.5037 18.8551C17.7634 16.7725 20.0066 15.8211 21.9248 16.1435C22.8954 16.3066 23.8006 16.8037 24.4005 17.6666C25.0012 18.5307 25.2301 19.6663 25.0335 20.9884C24.836 22.3157 24.008 23.5071 22.8083 24.7038C22.0398 25.4704 21.0738 26.2822 19.928 27.1728H25.3331C25.825 27.1728 26.2238 27.5715 26.2238 28.0634C26.2238 28.5553 25.825 28.954 25.3331 28.954H17.2657C16.881 28.954 16.5398 28.7069 16.4196 28.3414C16.2995 27.9759 16.4277 27.5746 16.7375 27.3464C18.8551 25.786 20.449 24.5413 21.5503 23.4427C22.6588 22.337 23.1589 21.4839 23.2716 20.7263C23.4167 19.751 23.2262 19.098 22.9379 18.6833C22.6488 18.2674 22.1954 17.9953 21.6295 17.9001Z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-display  text-[25px] mb-2">AI Voice Agents</h3>
+              <p class="text-white/70 leading-relaxed">
+                Human-like AI voice agents that handle customer support, sales, and operations at
+                scale
+                — delivering real-time intelligent conversations that resolve, convert, and impress.
+              </p>
+            </div>
+            <!-- <a href="#" aria-label="Explore AI Voice Agents"
+                                class="arrow-btn absolute right-6 bottom-6 z-10 w-9 h-9 rounded-full bg-white/10 flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 text-white"
+                                    viewBox="0 0 24 24" fill="none">
+                                    <path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a> -->
+          </article>
+        </article>
+
+        <!-- CARD 4a — AI Training & Enablement -->
+        <article
+          class="cardd bg-[url(images/services-item-bg.png)] h-[400px] md:h-auto bg-cover bg-center relative overflow-hidden rounded-2xl md:rounded-3xl lg:row-span-2 bg-[#AC8DE0] text-white flex flex-col justify-between">
+          <div class="p-8">
+
+            <h3 class="font-display  text-[25px] mb-3">
+              AI Training & Enablement
+            </h3>
+            <p class="text-white/85 leading-relaxed">
+              Hands-on AI Training & Enablement that equips your
+              teams with the skills, frameworks, and confidence to
+              adopt and scale AI across your entire organisation.
+            </p>
+          </div>
+
+
+
+
+
+          <!-- <a href="#" aria-label="Explore AI Agents"
+                            class="arrow-btn absolute right-6 bottom-6 z-10 w-10 h-10 rounded-full bg-ink flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-white" viewBox="0 0 24 24"
+                                fill="none">
+                                <path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg>
+                        </a> -->
+
+          <img src="images/Vector.png" alt="x" class="hidden md:block w-full h-auto absolute -bottom-8 -left-14 px-2">
+        </article>
+
+      </div>
     </div>
   </section>
 
@@ -1070,7 +961,7 @@
 
 
 
-  <footer class="footerr relative isolate overflow-hidden bg-ink py-16 text-white sm:py-20">
+  <footer class="footerr relative isolate overflow-hidden bg-ink py-16 text-white">
 
     <!-- Ambient gradient glow — using project gradient (violet #7c5cff + blue #4f8dff) -->
     <div aria-hidden="true" class="pointer-events-none absolute inset-0 z-0">
@@ -1089,169 +980,10 @@
     <!-- =========================================================
          GET IN TOUCH — heading + form
     ========================================================= -->
-    <section class="relative z-10 ">
-      <div class="container">
-        <div class="grid grid-cols-1 gap-12 md:grid-cols-2 md:gap-8">
-
-          <!-- Left: heading + contact -->
-          <div class="flex flex-col justify-between">
-            <div class="relative">
-
-              <!-- Premium accent glow behind the heading -->
-              <div aria-hidden="true" class="pointer-events-none absolute -left-10 -top-16 h-[340px] w-[420px] z-0
-                  bg-[radial-gradient(circle_at_30%_30%,rgba(124,92,255,0.28),transparent_60%),radial-gradient(circle_at_70%_60%,rgba(79,140,255,0.20),transparent_65%)]
-                  blur-[50px]">
-              </div>
-
-              <div class="w-[230px] h-auto ringgg absolute rotate-loop ">
-                <img src="images/circel.avif" alt="steel circel image " class="w-full h-auto object-cover object-center"
-                  loading="lazy">
-              </div>
-              <!-- Icon-tag, same component used for "WHO WE ARE" / "FEATURED PROJECTS" / "TESTIMONIAL" -->
-
-
-              <div
-                class="mb-7 relative z-50 flex items-center text-white gap-3 text-xs font-semibold uppercase tracking-[0.2em]">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="rotate-360 w-5 h-5">
-                  <path
-                    d="M13.1202 17.0228L8.92129 14.7324C8.19135 15.5125 7.15261 16 6 16C3.79086 16 2 14.2091 2 12C2 9.79086 3.79086 8 6 8C7.15255 8 8.19125 8.48746 8.92118 9.26746L13.1202 6.97713C13.0417 6.66441 13 6.33707 13 6C13 3.79086 14.7909 2 17 2C19.2091 2 21 3.79086 21 6C21 8.20914 19.2091 10 17 10C15.8474 10 14.8087 9.51251 14.0787 8.73246L9.87977 11.0228C9.9583 11.3355 10 11.6629 10 12C10 12.3371 9.95831 12.6644 9.87981 12.9771L14.0788 15.2675C14.8087 14.4875 15.8474 14 17 14C19.2091 14 21 15.7909 21 18C21 20.2091 19.2091 22 17 22C14.7909 22 13 20.2091 13 18C13 17.6629 13.0417 17.3355 13.1202 17.0228ZM6 14C7.10457 14 8 13.1046 8 12C8 10.8954 7.10457 10 6 10C4.89543 10 4 10.8954 4 12C4 13.1046 4.89543 14 6 14ZM17 8C18.1046 8 19 7.10457 19 6C19 4.89543 18.1046 4 17 4C15.8954 4 15 4.89543 15 6C15 7.10457 15.8954 8 17 8ZM17 20C18.1046 20 19 19.1046 19 18C19 16.8954 18.1046 16 17 16C15.8954 16 15 16.8954 15 18C15 19.1046 15.8954 20 17 20Z">
-
-                  </path>
-                </svg>
-                Get in touch
-              </div>
-
-              <!-- Heading with the same gradient-word treatment as the hero -->
-              <h2 class="footer-head relative z-10 md:text-[40px] lg:text-[60px] text-4xl leading-[1.08]">
-                <span class="inline-block">Partner with the </span>
-                <span class="inline-block">Most Trusted</span>
-                <span class="text-violet inline-block">AI Agency in India.</span>
-                <span class="inline-block"> Let's Build Your</span>
-                <span class="text-blue inline-block">AI Future</span>
-                <span class="inline-block">Together</span>
-              </h2>
-
-              <p class="relative z-10 mt-6 max-w-md text-sm leading-6 text-white/60 sm:text-base">
-                Whether you're just exploring AI or ready to scale enterprise-wide, The AI Division
-                is the AI agency built for exactly where you are. Let's start your transformation today.
-              </p>
-            </div>
-
-            <!-- Contact info — styled like the "12+ / 250+ / 40%" stat row -->
-            <div class="mt-10 grid grid-cols-1 max-w-sm md:grid-cols-2 gap-6 border-t border-white/10 pt-6">
-              <div>
-                <span class="mb-1 block text-[10px] uppercase tracking-[0.15em] text-white/40">Contact</span>
-                <strong class="text-lg font-semibold">+91 7574959400</strong>
-              </div>
-              <div>
-                <span class="mb-1 block text-[10px] uppercase tracking-[0.15em] text-white/40">Email</span>
-                <strong class="text-lg font-semibold">info@theaidivision.com</strong>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right: form panel -->
-          <div class="formWraper overflow-hidden">
-            <form action="#" method="POST"
-              class="contact-form rounded-3xl border border-[var(--border-primary)] bg-white/5 p-5 shadow-2xl backdrop-blur-xl sm:p-8">
-              <div class="space-y-5">
-
-                <!-- Full Name -->
-                <div>
-                  <label for="full-name" class="mb-2 block text-sm font-medium text-white">
-                    Full Name<span class="text-cyan">*</span>
-                  </label>
-                  <input type="text" id="full-name" name="full_name" required autocomplete="name"
-                    placeholder="Enter your full name" class="h-12 w-full rounded-[8px] border border-[var(--border-primary)] bg-white/5 px-4 text-sm text-white
-                           outline-none transition-all duration-300 placeholder:text-white/30
-                           focus:border-violet focus:bg-white/10 focus:ring-4 focus:ring-violet/20" />
-                </div>
-
-                <!-- Business Email -->
-                <div>
-                  <label for="business-email" class="mb-2 block text-sm font-medium text-white">
-                    Business Email<span class="text-cyan">*</span>
-                  </label>
-                  <input type="email" id="business-email" name="business_email" required autocomplete="email"
-                    placeholder="name@company.com" class="h-12 w-full rounded-[8px] border border-[var(--border-primary)] bg-white/5 px-4 text-sm text-white
-                           outline-none transition-all duration-300 placeholder:text-white/30
-                           focus:border-violet focus:bg-white/10 focus:ring-4 focus:ring-violet/20" />
-                </div>
-
-                <!-- Company Name -->
-                <div>
-                  <label for="company-name" class="mb-2 block text-sm font-medium text-white">
-                    Company Name<span class="text-cyan">*</span>
-                  </label>
-                  <input type="text" id="company-name" name="company_name" required autocomplete="organization"
-                    placeholder="Enter company name" class="h-12 w-full rounded-[8px] border border-[var(--border-primary)] bg-white/5 px-4 text-sm text-white
-                           outline-none transition-all duration-300 placeholder:text-white/30
-                           focus:border-violet focus:bg-white/10 focus:ring-4 focus:ring-violet/20" />
-                </div>
-
-                <!-- Phone Number -->
-                <div>
-                  <label for="phone-number" class="mb-2 block text-sm font-medium text-white">
-                    Phone Number<span class="text-cyan">*</span>
-                  </label>
-                  <div class="grid grid-cols-1 gap-3 sm:grid-cols-[150px_1fr]">
-                    <select id="country-code" name="country_code" required class="h-12 w-full cursor-pointer rounded-[8px] border border-[var(--border-primary)] bg-white/5 px-4
-                             text-sm text-white outline-none transition-all duration-300
-                             focus:border-violet focus:ring-4 focus:ring-violet/20">
-                      <option class="text-ink" value="+91">India +91</option>
-                      <option class="text-ink" value="+1">US +1</option>
-                      <option class="text-ink" value="+44">UK +44</option>
-                      <option class="text-ink" value="+971">UAE +971</option>
-                      <option class="text-ink" value="+61">Australia +61</option>
-                    </select>
-                    <input type="tel" id="phone-number" name="phone_number" required inputmode="tel" autocomplete="tel"
-                      placeholder="Enter phone number" pattern="[0-9\s()+-]{7,18}" class="h-12 w-full rounded-[8px] border border-[var(--border-primary)] bg-white/5 px-4 text-sm text-white
-                             outline-none transition-all duration-300 placeholder:text-white/30
-                             focus:border-violet focus:bg-white/10 focus:ring-4 focus:ring-violet/20" />
-                  </div>
-                </div>
-
-                <!-- Message -->
-                <div>
-                  <label for="message" class="mb-2 block text-sm font-medium text-white">
-                    Your Message<span class="text-cyan">*</span>
-                  </label>
-                  <textarea id="message" name="message" rows="4" required placeholder="Write your message..." class="w-full resize-y rounded-[8px] border border-[var(--border-primary)] bg-white/5 px-4 py-3 text-sm text-white
-                           outline-none transition-all duration-300 placeholder:text-white/30
-                           focus:border-violet focus:bg-white/10 focus:ring-4 focus:ring-violet/20"></textarea>
-                </div>
-
-                <!-- Consent -->
-                <div class="flex items-start gap-3">
-                  <input type="checkbox" id="consent" name="consent" required
-                    class="mt-1 h-4 w-4 cursor-pointer rounded border-white/20 bg-white/5 accent-violet" />
-                  <label for="consent" class="cursor-pointer text-xs leading-5 text-white/50">
-                    I consent to the processing of my personal data for marketing purposes, including
-                    receiving newsletters, marketing calls and SMS messages.
-                  </label>
-                </div>
-
-                <!-- Submit — 8px radius, border matches input style -->
-                <button type="submit" class="group flex h-14 w-full items-center justify-center gap-3 rounded-[8px]
-                         border border-[var(--border-primary)] bg-gradient-to-r from-violet to-blue text-white
-                         font-semibold transition-all duration-300 hover:opacity-90">
-                  <span>Submit</span>
-                  <svg xmlns="http://www.w3.org/2000/svg"
-                    class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16" />
-                  </svg>
-                </button>
-
-              </div>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
+    
 
     <!-- Divider -->
-    <div class="container relative z-10 mx-auto my-16 h-px w-[calc(100%-2rem)] rounded-full bg-white/10"></div>
+    <div class="container relative z-10 mx-auto mb-16 h-px w-[calc(100%-2rem)] rounded-full bg-white/10"></div>
 
     <!-- =========================================================
          LOWER FOOTER — brand, social, link columns
@@ -1308,7 +1040,7 @@
           <ul class="mt-4 space-y-3 text-sm text-white/70">
             <li><a class="transition-colors hover:text-white" href="#">About us</a></li>
             <li><a class="transition-colors hover:text-white" href="#">Services</a></li>
-            <li><a class="transition-colors hover:text-white" href="insights.html" target="_parent">AI Insights</a></li>
+            <li><a class="transition-colors hover:text-white" href="about.html" target="_parent">AI Insights</a></li>
             <li><a class="transition-colors hover:text-white" href="#">Case Studies</a></li>
             <li><a class="transition-colors hover:text-white" href="#">Contact Us</a></li>
             <li><a class="transition-colors hover:text-white" href="#">FAQ</a></li>
